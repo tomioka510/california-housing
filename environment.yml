@@ -1,0 +1,14 @@
+name: california
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.12
+  - pandas
+  - scikit-learn
+  - numpy
+  - jupyter
+  - lightgbm
+  - xgboost
+  - matplotlib
